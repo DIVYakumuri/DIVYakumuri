@@ -8,13 +8,18 @@
 
 ### 🚀 What I'm Learning:
 - Web Development
-- Python Basics 
+- LLMs
 - Hackerrank Problem solving
 
 ### 📌 Skills:
 - C programming
 - Oops with c++
 - Basic DBMS,PLSQL
+- Python
+- Java
+- React
+- HTML5,CSS3
+- JS
 
 ### 📌 Goals:
 - Contribute to open-source
